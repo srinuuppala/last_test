@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="en" style="background:hsl(160 25% 5%)">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0d1f14" />
+    <meta name="color-scheme" content="dark light" />
+
+    <!-- ══════════════════════════════════════
+         GOOGLE CONSENT MODE V2 (must run before GTM/gtag)
+         Defaults to denied for advertising + analytics storage so the site is
+         compliant out-of-the-box; the cookie banner calls gtag('consent',
+         'update', …) on acceptance, and a stored choice is replayed here so the
+         correct default is set before any tag fires (no flicker, no data gap).
+    ══════════════════════════════════════ -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      (function () {
+        var granted = false;
+        try { granted = localStorage.getItem('gt_consent') === 'granted'; } catch (e) {}
+        var v = granted ? 'granted' : 'denied';
+        gtag('consent', 'default', {
+          ad_storage: v,
+          ad_user_data: v,
+          ad_personalization: v,
+          analytics_storage: v,
+          functionality_storage: 'granted',
+          security_storage: 'granted',
+          wait_for_update: 500
+        });
+        gtag('set', 'url_passthrough', true);
+        gtag('set', 'ads_data_redaction', !granted);
+      })();
+    </script>
+
+    <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-TD5HFZ79');</script>
+    <!-- End Google Tag Manager -->
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-MKXRJHXL9C"></script>
+    <script>
+      gtag('js', new Date());
+      // Initial page_view fires here. SPA route-change page_views are handled by
+      // GA4 Enhanced Measurement ("page changes based on browser history events",
+      // on by default) — so we do NOT send page_view manually and there are no
+      // duplicate pageviews. Custom events (leads, scroll_depth, brochure_download)
+      // use distinct names that never collide with Enhanced Measurement.
+      gtag('config', 'G-MKXRJHXL9C', { send_page_view: true });
+    </script>
+
+    <!-- ══════════════════════════════════════
+         PRIMARY SEO — HOME PAGE
+    ══════════════════════════════════════ -->
+    <title>GloryTecks — Best IT Training Institute in Hyderabad | Data Science, AI, Python, Power BI Courses</title>
+    <meta name="description" content="GloryTecks is Hyderabad's #1 IT training institute at Ameerpet & Kukatpally. Enroll in Data Science, Generative AI, Agentic AI, Python, Power BI, MLOps, SQL Server & Data Engineering courses. 100% placement support, real-time projects, expert mentors. Book a free demo today!" />
+    <meta name="keywords" content="data science training Hyderabad, AI course Hyderabad, python training Hyderabad, power BI training Hyderabad, data engineering course Hyderabad, generative AI course Hyderabad, IT training institute Hyderabad, MLOps course Hyderabad" />
+    <meta name="author" content="GloryTecks" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="googlebot" content="index, follow" />
+    <meta name="bingbot" content="index, follow" />
+    <meta name="revisit-after" content="7 days" />
+    <meta name="language" content="English" />
+    <meta name="category" content="Education, IT Training, Professional Development" />
+    <meta name="classification" content="Education" />
+    <meta name="coverage" content="Hyderabad, Telangana, India" />
+    <meta name="target" content="all" />
+    <meta name="HandheldFriendly" content="True" />
+    <meta name="MobileOptimized" content="320" />
+    <link rel="canonical" href="https://glorytecks.com/" />
+    <link rel="alternate" hreflang="en-in" href="https://glorytecks.com/" />
+    <link rel="alternate" hreflang="x-default" href="https://glorytecks.com/" />
+
+    <!-- ══════════════════════════════════════
+         GEO / LOCAL SEO
+    ══════════════════════════════════════ -->
+    <meta name="geo.region" content="IN-TG" />
+    <meta name="geo.placename" content="Ameerpet, Hyderabad, Telangana, India" />
+    <meta name="geo.position" content="17.4375;78.4463" />
+    <meta name="ICBM" content="17.4375, 78.4463" />
+
+    <!-- ══════════════════════════════════════
+         OPEN GRAPH
+    ══════════════════════════════════════ -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="GloryTecks — IT Training Institute Hyderabad" />
+    <meta property="og:url" content="https://glorytecks.com/" />
+    <meta property="og:title" content="GloryTecks — Best IT Training Institute in Hyderabad | Data Science, AI, Python" />
+    <meta property="og:description" content="Hyderabad's top IT training institute at Ameerpet. Data Science, Generative AI, Agentic AI, Python, Power BI, MLOps, Data Engineering with 100% placement support. Free demo available." />
+    <meta property="og:image" content="https://glorytecks.com/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="GloryTecks IT Training Institute Hyderabad — Data Science, AI, Python Courses" />
+    <meta property="og:locale" content="en_IN" />
+
+    <!-- ══════════════════════════════════════
+         TWITTER CARD
+    ══════════════════════════════════════ -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@glorytecks" />
+    <meta name="twitter:creator" content="@glorytecks" />
+    <meta name="twitter:title" content="GloryTecks — Best IT Training Institute in Hyderabad" />
+    <meta name="twitter:description" content="Data Science, Generative AI, Agentic AI, Python, Power BI, MLOps courses with 100% placement. Best IT training in Ameerpet Hyderabad." />
+    <meta name="twitter:image" content="https://glorytecks.com/og-image.jpg" />
+    <meta name="twitter:image:alt" content="GloryTecks IT Training Institute Hyderabad" />
+
+    <!-- ══════════════════════════════════════
+         AI SEARCH OPTIMIZATION
+         (ChatGPT, Gemini, Claude, Perplexity, Google AI)
+    ══════════════════════════════════════ -->
+    <meta name="ai-content-declaration" content="human-authored" />
+    <meta name="subject" content="IT Training, Data Science, AI, Machine Learning courses in Hyderabad" />
+    <meta name="abstract" content="GloryTecks provides industry-aligned IT training in Data Science, Generative AI, Agentic AI, Python, Power BI, MLOps, SQL Server, and Data Engineering at Ameerpet, Hyderabad with 100% placement support." />
+
+    <!-- ══════════════════════════════════════
+         EDUCATIONAL ORGANIZATION SCHEMA
+    ══════════════════════════════════════ -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "EducationalOrganization",
+      "@id": "https://glorytecks.com/#organization",
+      "name": "GloryTecks",
+      "alternateName": ["Glory Tecks", "Glory Technologies Training Institute", "Glorytecks Hyderabad"],
+      "url": "https://glorytecks.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://glorytecks.com/logo.png",
+        "width": 256,
+        "height": 244
+      },
+      "knowsAbout": ["Data Science", "Artificial Intelligence", "Machine Learning", "Generative AI", "Python Programming", "Power BI", "Data Engineering", "MLOps", "SQL", "Data Analytics"],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+919908099980",
+        "contactType": "customer service",
+        "areaServed": "IN",
+        "availableLanguage": ["English", "Hindi", "Telugu"]
+      },
+      "image": "https://glorytecks.com/og-image.jpg",
+      "description": "GloryTecks is Hyderabad's leading IT training institute offering Data Science, Generative AI, Agentic AI, Machine Learning, Python, Power BI, MLOps, Data Analytics, Data Engineering, and SQL Server courses with 100% placement support at Ameerpet and Kukatpally.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "603, Annapurna Block, Aditya Enclave",
+        "addressLocality": "Ameerpet, Hyderabad",
+        "addressRegion": "Telangana",
+        "postalCode": "500038",
+        "addressCountry": "IN"
+      },
+      "telephone": "+919908099980",
+      "email": "gloryteckss@gmail.com",
+      "foundingDate": "2020",
+      "numberOfEmployees": {
+        "@type": "QuantitativeValue",
+        "value": "20"
+      },
+      "areaServed": [
+        {"@type": "City", "name": "Hyderabad"},
+        {"@type": "City", "name": "Secunderabad"},
+        {"@type": "Place", "name": "Ameerpet"},
+        {"@type": "Place", "name": "Kukatpally"},
+        {"@type": "State", "name": "Telangana"}
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "IT Training Courses",
+        "itemListElement": [
+          {"@type": "Offer", "itemOffered": {"@type": "Course", "name": "Data Science Course Hyderabad"}},
+          {"@type": "Offer", "itemOffered": {"@type": "Course", "name": "Generative AI Course Hyderabad"}},
+          {"@type": "Offer", "itemOffered": {"@type": "Course", "name": "Agentic AI Course Hyderabad"}},
+          {"@type": "Offer", "itemOffered": {"@type": "Course", "name": "Python Programming Course Hyderabad"}},
+          {"@type": "Offer", "itemOffered": {"@type": "Course", "name": "Power BI Course Hyderabad"}},
+          {"@type": "Offer", "itemOffered": {"@type": "Course", "name": "MLOps Course Hyderabad"}},
+          {"@type": "Offer", "itemOffered": {"@type": "Course", "name": "Data Engineering Course Hyderabad"}},
+          {"@type": "Offer", "itemOffered": {"@type": "Course", "name": "Data Analytics Course Hyderabad"}},
+          {"@type": "Offer", "itemOffered": {"@type": "Course", "name": "SQL Server Course Hyderabad"}}
+        ]
+      },
+      "sameAs": [
+        "https://www.facebook.com/profile.php?id=61589860342695",
+        "https://www.instagram.com/glorytecks/",
+        "https://www.linkedin.com/company/glorytecks/",
+        "https://www.youtube.com/@glorytecks"
+      ]
+    }
+    </script>
+
+    <!-- ══════════════════════════════════════
+         LOCAL BUSINESS SCHEMA
+    ══════════════════════════════════════ -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": ["LocalBusiness", "EducationalOrganization"],
+      "@id": "https://glorytecks.com/#localbusiness",
+      "name": "GloryTecks IT Training Institute",
+      "description": "Best IT training institute in Hyderabad offering Data Science, AI, Python, Power BI, MLOps, Data Engineering courses with 100% placement support near Ameerpet Metro Station.",
+      "url": "https://glorytecks.com",
+      "telephone": "+919908099980",
+      "email": "gloryteckss@gmail.com",
+      "priceRange": "₹₹",
+      "currenciesAccepted": "INR",
+      "paymentAccepted": "Cash, Credit Card, Debit Card, UPI, Net Banking, EMI",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "603, Annapurna Block, Aditya Enclave",
+        "addressLocality": "Ameerpet",
+        "addressRegion": "Telangana",
+        "postalCode": "500038",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 17.4375,
+        "longitude": 78.4463
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+          "opens": "08:00",
+          "closes": "21:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Sunday",
+          "opens": "09:00",
+          "closes": "17:00"
+        }
+      ],
+      "hasMap": "https://www.google.com/maps?q=GloryTecks+Ameerpet+Hyderabad",
+      "image": "https://glorytecks.com/og-image.jpg",
+      "sameAs": [
+        "https://www.facebook.com/profile.php?id=61589860342695",
+        "https://www.instagram.com/glorytecks/",
+        "https://www.linkedin.com/company/glorytecks/"
+      ]
+    }
+    </script>
+
+    <!-- ══════════════════════════════════════
+         WEBSITE + SEARCHACTION SCHEMA
+    ══════════════════════════════════════ -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "@id": "https://glorytecks.com/#website",
+      "name": "GloryTecks",
+      "url": "https://glorytecks.com",
+      "description": "Best IT training institute in Hyderabad for Data Science, AI, Python, Power BI, MLOps, Data Engineering courses",
+      "publisher": {
+        "@id": "https://glorytecks.com/#organization"
+      },
+      "inLanguage": "en-IN",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://glorytecks.com/courses?q={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
+      }
+    }
+    </script>
+
+    <!-- ══════════════════════════════════════
+         BREADCRUMB SCHEMA (homepage)
+    ══════════════════════════════════════ -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "@id": "https://glorytecks.com/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://glorytecks.com/"
+        }
+      ]
+    }
+    </script>
+
+    <!-- ══════════════════════════════════════
+         FAQ SCHEMA (homepage)
+    ══════════════════════════════════════ -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is GloryTecks and where is it located?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "GloryTecks is Hyderabad's leading IT training institute located at 603, Annapurna Block, Aditya Enclave, Ameerpet, Hyderabad - 500038. We offer Data Science, Generative AI, Agentic AI, Python, Power BI, MLOps, Data Engineering, Data Analytics, and SQL Server training courses with 100% placement support."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which are the best courses offered at GloryTecks Hyderabad?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "GloryTecks offers the best Data Science course, Generative AI course, Agentic AI course, Python programming course, Power BI course, MLOps course, Data Engineering course, Data Analytics course, Machine Learning course, and SQL Server course in Hyderabad with placement assistance."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does GloryTecks provide 100% placement assistance?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, GloryTecks provides 100% placement assistance with 500+ hiring partners. Our placement support includes dedicated career counselors, resume building, ATS-friendly CV preparation, LinkedIn optimization, mock interview sessions, and exclusive campus placement drives."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does GloryTecks offer online training in Hyderabad?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, GloryTecks offers both online and offline (classroom) training. We have live online classes via Zoom/Google Meet, recorded lecture access, and in-person training at our Ameerpet center. Weekend and weekday batches are available for working professionals and students."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the fee structure at GloryTecks?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "GloryTecks offers flexible fee structures with EMI starting from ₹1,999/month. Scholarships are available for deserving students. Course fees vary by program — contact us at +91 9908099980 or visit our Ameerpet center for the latest fee structure and available discounts."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is GloryTecks the best Data Science training institute in Hyderabad?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "GloryTecks is consistently rated among the best Data Science training institutes in Hyderabad with a 4.9/5 rating from 500+ students. Our Data Science program covers Python, Machine Learning, Deep Learning, NLP, Generative AI, and real-world projects with 100% placement support."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who can join GloryTecks courses — freshers or experienced professionals?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "GloryTecks courses are open to everyone — freshers, graduates, BTech/degree students, and working professionals looking to upskill. We design specialized batches for beginners, career switchers, and experienced professionals wanting to transition into AI, Data Science, or Analytics roles."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does GloryTecks offer certification courses in Hyderabad?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, GloryTecks issues industry-recognized completion certificates and helps students earn certifications from AWS, Google, Microsoft, and other global platforms. Our certification courses in Data Science, AI, Python, Power BI, and MLOps are highly valued by Hyderabad employers."
+          }
+        }
+      ]
+    }
+    </script>
+
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <link rel="icon" type="image/png" href="/logo.png" />
+    <link rel="apple-touch-icon" href="/logo.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <!-- Fonts are self-hosted via @fontsource (bundled), so no external font requests -->
+    <!-- Analytics/tag endpoints — preconnect so the first hit is fast -->
+    <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin />
+    <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
+    <link rel="dns-prefetch" href="https://www.google-analytics.com" />
+    <link rel="dns-prefetch" href="https://wa.me" />
+  </head>
+  <body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TD5HFZ79"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <noscript>
+      <div style="padding:2rem;text-align:center;font-family:sans-serif;background:#0d1f14;color:#d4e8dc;min-height:100vh;display:flex;align-items:center;justify-content:center;">
+        <div>
+          <h1 style="font-size:1.5rem;margin-bottom:1rem;">GloryTecks — Best IT Training Institute in Hyderabad</h1>
+          <p>Please enable JavaScript to view this website.</p>
+          <p style="margin-top:1rem;">Call us: <a href="tel:+919908099980" style="color:#4ade80;">+91 9908099980</a></p>
+        </div>
+      </div>
+    </noscript>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

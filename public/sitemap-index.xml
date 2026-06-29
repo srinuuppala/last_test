@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap>
+    <loc>https://glorytecks.com/sitemap.xml</loc>
+    <lastmod>2026-06-26</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://glorytecks.com/blog-sitemap.xml</loc>
+    <lastmod>2026-06-26</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://glorytecks.com/category-sitemap.xml</loc>
+    <lastmod>2026-06-26</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://glorytecks.com/image-sitemap.xml</loc>
+    <lastmod>2026-06-26</lastmod>
+  </sitemap>
+</sitemapindex>

@@ -1,0 +1,16 @@
+{
+  "name": "GloryTecks — IT Training Institute Hyderabad",
+  "short_name": "GloryTecks",
+  "description": "Data Science, AI, Python, Power BI & Data Engineering training in Hyderabad with 100% placement support.",
+  "start_url": "/?utm_source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0d1f14",
+  "theme_color": "#0d1f14",
+  "lang": "en-IN",
+  "categories": ["education", "productivity"],
+  "icons": [
+    { "src": "/logo.png", "sizes": "256x244", "type": "image/png", "purpose": "any" },
+    { "src": "/favicon.ico", "sizes": "48x48", "type": "image/x-icon" }
+  ]
+}
